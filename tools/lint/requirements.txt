@@ -5,5 +5,5 @@ cpplint==2.0.2
 isort==9.0.2
 mypy==2.4.1
 pre-commit==4.7.0
-ruff==0.17.6
+ruff==0.17.7
 clang-format==23.1.*
