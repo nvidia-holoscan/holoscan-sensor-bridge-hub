@@ -4,7 +4,7 @@ This directory contains **Analog Devices (ADI)** sensor integrations, GPU-accele
 
 These examples demonstrate how ADI sensing technologies can be integrated into NVIDIA Holoscan workflows for real-time robotics, industrial automation, edge AI, autonomous systems, and multi-modal sensor fusion.
 
-Built and tested with Holoscan Sensor Bridge v2.7.0 and Holoscan SDK v4.4 (10/1/2026).
+Built and tested with Holoscan Sensor Bridge v2.7.0 and Holoscan SDK v4.4 (minimum) or v4.6 (10/1/2026).
 
 Current support includes:
 
@@ -17,7 +17,7 @@ Current support includes:
 
 ## Table of Contents
 
-- [Supported Hardware](#supported-hardware)
+- [Supported Hardware Software Versions](#supported-hardware-software-versions)
 - [Repository Layout](#repository-layout)
 - [Module Documentation](#module-documentation)
 - [Prerequisites](#prerequisites)
@@ -31,17 +31,17 @@ Current support includes:
 - [License](#license)
 - [Support](#support)
 
-## Supported Hardware
+## Supported Hardware Software Versions
 
-| Category | Part Number / Platform | Status | Description | Product Link |
-| --- | --- | --- | --- | --- |
-| 3D Depth Camera | ADCAM3175-2M-EBZ / ADTF3175 | Supported | Time-of-Flight 3D depth camera | [ADTF3175 product page](https://www.analog.com/en/products/adtf3175.html) |
-| Industrial IMU | ADIS16505 | Supported | Precision industrial inertial measurement unit | [ADIS16505 product page](https://www.analog.com/en/products/adis16505.html) |
-| Industrial IMU | ADIS16607 | Supported | Precision miniature MEMS inertial measurement unit | [ADIS16607 product page](https://www.analog.com/en/products/adis16607.html) |
-| A2B Audio | AD2428 | Supported | A2B transceiver used for the master node | [AD2428 product page](https://www.analog.com/en/products/ad2428.html) |
-| A2B Audio | AD2427 | Supported | A2B transceiver used for microphone nodes | [AD2427 product page](https://www.analog.com/en/products/ad2427.html) |
-| Sensor Connectivity | NVIDIA Holoscan Sensor Bridge | Supported | FPGA-based sensor connectivity platform | [Lattice FPGA](https://www.latticesemi.com/Products/DevelopmentBoardsAndKits/lattice-nvidia-edge-ai), [Microchip FPGA](https://www.microchip.com/en-us/products/fpgas-and-plds/boards-and-kits/ethernet-sensor-bridge) |
-| AI Compute | NVIDIA Jetson / IGX / DGX Spark | Supported | GPU-accelerated AI processing platforms | [NVIDIA Holoscan Sensor Bridge](https://www.nvidia.com/en-us/technologies/holoscan-sensor-bridge/) |
+| Category | Part Number / Platform | Status | Description | Product Link | Software Version |
+| --- | --- | --- | --- | --- | --- |
+| 3D Depth Camera | ADCAM3175-2M-EBZ / ADTF3175 | Supported | Time-of-Flight 3D depth camera | [ADTF3175 product page](https://www.analog.com/en/products/adtf3175.html) | Firmware >8.0.0 |
+| Industrial IMU | ADIS16505 | Supported | Precision industrial inertial measurement unit | [ADIS16505 product page](https://www.analog.com/en/products/adis16505.html) | NA |
+| Industrial IMU | ADIS16607 | Supported | Precision miniature MEMS inertial measurement unit | [ADIS16607 product page](https://www.analog.com/en/products/adis16607.html) | NA |
+| A2B Audio | AD2428 | Supported | A2B transceiver used for the master node | [AD2428 product page](https://www.analog.com/en/products/ad2428.html) | NA |
+| A2B Audio | AD2427 | Supported | A2B transceiver used for microphone nodes | [AD2427 product page](https://www.analog.com/en/products/ad2427.html) | NA |
+| Sensor Connectivity | NVIDIA Holoscan Sensor Bridge | Supported | FPGA-based sensor connectivity platform | [Lattice FPGA](https://www.latticesemi.com/Products/DevelopmentBoardsAndKits/lattice-nvidia-edge-ai), [Microchip FPGA](https://www.microchip.com/en-us/products/fpgas-and-plds/boards-and-kits/ethernet-sensor-bridge) | RTL version v2603/v2606 |
+| AI Compute | NVIDIA AGX Orin/ Thor / IGX / DGX Spark | Supported | GPU-accelerated AI processing platforms | [NVIDIA Holoscan Sensor Bridge](https://www.nvidia.com/en-us/technologies/holoscan-sensor-bridge/) | v2.7.0 |
 
 ## Repository Layout
 
@@ -160,7 +160,7 @@ adi/examples/
 
 ## Build
 
-Run all host-side commands from the root of the Holoscan Sensor Bridge repository.
+Run all host-side commands from the root of the Holoscan Sensor Bridge Hub repository.
 
 ### 1. Build the Docker Image
 
@@ -178,6 +178,8 @@ Holoviz applications require access to the host display:
 ```bash
 xhost +
 ```
+
+The project uses ROS as well for displaying IMU planes. Refer to individual README files for more details about setup.
 
 ### 3. Run the Development Container
 
@@ -445,9 +447,10 @@ Together, ADI sensing technologies and NVIDIA accelerated computing provide a sc
 
 ## License
 
-Refer to the main repository license and contribution guidelines for usage restrictions and contribution policies.
+This project uses project uses the Apache License 2.0. Refer to the main repository license and contribution guidelines for usage restrictions and contribution policiesi and details.
 
 ## Support
 
 - Contact the applicable FPGA vendor for access to Sensor Bridge RTL supporting ADI modules.
 - Contact **<Holo.Scan@analog.com>** for ADI Holoscan support inquiries.
+- Maintained by Sib Dey (<Sib.Dey@analog.com>)

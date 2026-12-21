@@ -156,7 +156,7 @@ void ADTFUnpackOp::start() {
 
   if (num_planes_ != 3) {
     throw std::runtime_error(fmt::format("num_planes = 3 supported now, input was {}",
-                                         num_planes_));
+                                         num_planes_.get()));
   }
 
   // For profiling
