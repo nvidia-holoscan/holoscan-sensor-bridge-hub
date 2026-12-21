@@ -9,15 +9,18 @@ jobs:
   compliance-check:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         fetch-depth: 0
 
     - name: Check copyright headers (PR - changed files only)
       if: github.event_name == 'pull_request'
+      env:
+        # Passed via env so branch names cannot inject into the shell script.
+        BASE_REF: ${{ github.base_ref }}
       run: |
         echo "Checking copyright headers in changed files..."
-        python3 .github/workflows/scripts/check_copyright.py --git-modified-only origin/${{ github.base_ref }} \
+        python3 .github/workflows/scripts/check_copyright.py --git-modified-only "origin/${BASE_REF}" \
           --exclude-config .github/workflows/scripts/copyright_excludes.txt
         # full check without other code modifications: python3 .github/workflows/scripts/check_copyright.py \
         #  --exclude-config .github/workflows/scripts/copyright_excludes.txt  --ignore-year-mismatch .
