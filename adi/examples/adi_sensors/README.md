@@ -447,7 +447,7 @@ Together, ADI sensing technologies and NVIDIA accelerated computing provide a sc
 
 ## License
 
-This project uses project uses the Apache License 2.0. Refer to the main repository license and contribution guidelines for usage restrictions and contribution policies and details.
+This project uses Apache License 2.0. Refer to the main repository license and contribution guidelines for usage restrictions and contribution policies and details.
 
 ## Support
 
