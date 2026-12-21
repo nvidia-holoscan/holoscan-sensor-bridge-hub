@@ -33,9 +33,9 @@ Current support includes:
 
 ## Supported Hardware Software Versions
 
-| Category | Part Number / Platform | Status | Description | Product Link | Software Version |
+| Category | Part Number / Platform | Status | Description | Product Link | Tested Software Version |
 | --- | --- | --- | --- | --- | --- |
-| 3D Depth Camera | ADCAM3175-2M-EBZ / ADTF3175 | Supported | Time-of-Flight 3D depth camera | [ADTF3175 product page](https://www.analog.com/en/products/adtf3175.html) | Firmware >8.0.0 |
+| 3D Depth Camera | ADCAM3175-2M-EBZ / ADTF3175 | Supported | Time-of-Flight 3D depth camera | [ADTF3175 product page](https://www.analog.com/en/products/adtf3175.html) | Firmware 8.2.0 |
 | Industrial IMU | ADIS16505 | Supported | Precision industrial inertial measurement unit | [ADIS16505 product page](https://www.analog.com/en/products/adis16505.html) | NA |
 | Industrial IMU | ADIS16607 | Supported | Precision miniature MEMS inertial measurement unit | [ADIS16607 product page](https://www.analog.com/en/products/adis16607.html) | NA |
 | A2B Audio | AD2428 | Supported | A2B transceiver used for the master node | [AD2428 product page](https://www.analog.com/en/products/ad2428.html) | NA |
