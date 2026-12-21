@@ -453,9 +453,9 @@ int main(int argc, char** argv) {
       } else if (opt->name == std::string("numPlanes")) {
         num_planes = std::stoi(argument);
 
-        if (num_planes < 2 || num_planes > 3) {
+        if (num_planes != 3) {
           throw std::runtime_error(fmt::format(
-              "Unhandled numPlanes (2 (Depth + AB) or 3 (Depth + AB + Conf)) \"{}\"", num_planes));
+              "3 (D+AB+Conf). 3 supported, input \"{}\"", num_planes));
         }
       } else if (opt->name == std::string("captureFps")) {
         tof_fps = std::stoi(argument);
@@ -588,7 +588,7 @@ int main(int argc, char** argv) {
           << "  --hololink <ip>      Hololink board IP (default " << hololink_ip << ")\n"
           << "  --capture <0/1>      Capture and display Adcam data\n"
           << "  --captureMode <0-9>  Adcam Capture code, required with --capture; see --getModes\n"
-          << "  --numPlanes <2/3>    Adcam Capture planes (Depth, AB, Conf), default 3\n"
+          << "  --numPlanes <3>      Adcam Capture planes (Depth, AB, Conf), default 3\n"
           << "  --captureFps <1-70>  Adcam Capture FPS (some FPS may not work), default 30\n"
           << "  --resetAdcam <0/1>   Reset ADCAM module\n"
           << "  --getModes <0/1>     Read the mode map table from the CCB and print it\n"

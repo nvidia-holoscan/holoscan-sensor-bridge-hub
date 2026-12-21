@@ -437,7 +437,7 @@ python3 adi/examples/adi_sensors/aditof/python/adcam_player.py --firmwareUpdate 
 | `--frame-limit <n>` | integer | `0` | Stop after `n` frames; `0` runs until interrupted. |
 | `--ibv-name <dev>` | string | auto-detected | InfiniBand device name; an empty value uses the Linux receiver. |
 | `--ibv-port <n>` | integer | `1` | InfiniBand port number. |
-| `--numPlanes <2\|3>` | integer | `3` | `2` = Depth + Active Brightness; `3` = Depth + Active Brightness + Confidence. |
+| `--numPlanes <3>` | integer | `3` | `3` = Depth + Active Brightness + Confidence. |
 | `--captureFps <1-70>` | integer | `30` | Requested ToF frame rate. Some rates may not work with every mode. |
 | `--metadata <0-256>` | integer | `0` | Metadata bytes removed from received MIPI data. |
 | `--maxMipi <1000\|1500\|2000\|2500>` | integer, Mbps/lane | `2500` | Maximum supported MIPI lane speed. |
